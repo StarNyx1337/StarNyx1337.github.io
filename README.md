@@ -7,7 +7,7 @@
 | 路径 | 说明 |
 |---|---|
 | `docs/index.html` | GitHub Pages 根页面，含验证用的 `<meta name="msvalidate.01">` 标签与简短说明 |
-| `docs/sitemap.xml` | 站点地图（根页面与 Astra-NG 项目页） |
+| `docs/sitemap.xml` | 站点地图（根页面与 Astra-NG / AIMapper-Plus 项目页） |
 | `docs/robots.txt` | 爬虫规则与站点地图声明 |
 | `docs/50d364edbb5f5307a039ef3ddd6ebf82.txt` | IndexNow 密钥验证文件 |
 | `LICENSE` | MIT 许可协议 |
